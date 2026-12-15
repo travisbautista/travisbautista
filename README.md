@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm Travis.
 
-<!--
-**travisrbautista/travisrbautista** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm based in San Francisco. I work in enterprise technology and build things out of curiosity, particularly around cities, data, and everyday life.
 
-Here are some ideas to get you started:
+Today, I'm an Account Executive at Salesforce. Previously, I worked in sales strategy at Google, served as a Navy logistics officer, and worked in climate research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Personal website](https://travisbautista.me) · [SF Builds](https://sfbuilds.org)
+
+## Things I've built
+
+- **[SF Builds](https://sfbuilds.org).** An independent civic data project making San Francisco's housing production and development pipeline easier to understand through public data.
+- **Dance Sync.** A browser extension that synchronizes dance choreography videos with the music you're listening to. Built out of a love for house dance.
+- **[Personal website](https://travisbautista.me).** My small corner of the internet, built from scratch.
+
+## What I'm exploring
+
+- Applied AI and practical automation
+- Cities, housing, and transportation
+- Climate, logistics, and complex systems
+- How emerging technology becomes useful in practice
+
+## Background
+
+- **Salesforce.** Enterprise technology and go-to-market execution.
+- **Google.** Sales strategy and operations.
+- **U.S. Navy.** Submarine logistics and operational leadership.
+- **Education.** MBA from UC Berkeley Haas and an undergraduate background in marine biology and mathematics. Go Bears.
+
+---
+
+Away from the keyboard: running, house dance, photography, exploring cities, and hanging out with my cats, Miso and Bok Choy.
+
+Made in San Francisco.
