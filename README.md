@@ -2,7 +2,7 @@
 
 I'm based in San Francisco. I work in enterprise technology and build things out of curiosity, particularly around cities, data, and everyday life.
 
-Today, I'm an Account Executive at Salesforce. Previously, I worked in sales strategy at Google, served as a Navy logistics officer, and worked in climate research.
+Today, I'm an Account Executive at Salesforce, working with technology companies to translate emerging technology into business value. My background spans commercial strategy at Google, operational leadership in the Navy, and climate research.
 
 [Personal website](https://travisbautista.me) · [SF Builds](https://sfbuilds.org)
 
