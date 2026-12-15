@@ -10,7 +10,7 @@ Today, I'm an Account Executive at Salesforce. Previously, I worked in sales str
 
 - **[SF Builds](https://sfbuilds.org).** An independent civic data project making San Francisco's housing production and development pipeline easier to understand through public data.
 - **Dance Sync.** A browser extension that synchronizes dance choreography videos with the music you're listening to. Built out of a love for house dance.
-- **[Personal website](https://travisbautista.me).** My small corner of the internet, built from scratch.
+- **[Personal website](https://travisbautista.me).** My small corner of the internet.
 
 ## What I'm exploring
 
