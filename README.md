@@ -2,7 +2,7 @@
 
 I'm based in San Francisco & am guided by a curiosity over both the small and large scale, particularly in the built environment and how people, nature, and things are interconnected.
 
-I work at the intersection of technology, commercial strategy, and operations. Today, I'm an Account Executive at Salesforce, following earlier roles in sales strategy at Google, submarine logistics in the Navy, and climate research.
+I work at the intersection of technology and how people come together to build and solve problems. Today, I'm in the AI space at Salesforce and have a career spanning sales strategy at Google, submarine logistics in the Navy, and climate research.
 
 [Personal website](https://travisbautista.me) · [SF Builds](https://sfbuilds.org)
 
