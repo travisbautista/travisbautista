@@ -1,6 +1,6 @@
 # Hey, I'm Travis.
 
-I'm based in San Francisco. I work in enterprise technology and build things out of curiosity, particularly around cities, data, and everyday life.
+I'm based in San Francisco & am guided by a curiosity in the small and large scale, particularly around the built environment, systems, and the minutiae of everyday life.
 
 I work at the intersection of technology, commercial strategy, and operations. Today, I'm an Account Executive at Salesforce, following earlier roles in sales strategy at Google, submarine logistics in the Navy, and climate research.
 
