@@ -14,7 +14,6 @@ I am fascinated in how people come together to build and solve problems (or don'
 
 ## What I'm exploring
 
-- Applied AI and practical automation
 - Cities, housing, and transportation
 - Climate, logistics, and complex systems
 - How emerging technology becomes useful in practice
